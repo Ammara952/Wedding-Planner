@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Dream Wedding Planner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fa-solid fa-ring me-2"></i>Dream Wedding</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a href="contact.html"
+                            class="btn btn-primary btn-sm rounded-pill px-4">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="section-padding bg-light text-center" style="padding-top: 150px;">
+        <div class="container" data-aos="fade-up">
+            <h1 class="font-playfair display-4">Contact Us</h1>
+            <p class="lead text-muted">Start planning your dream wedding today.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row items-center">
+                <!-- Contact Info -->
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right">
+                    <h2 class="font-playfair display-6 mb-4">Get In Touch</h2>
+                    <p class="text-muted mb-5">We'd love to hear from you. Fill out the form or contact us directly to
+                        schedule a consultation.</p>
+
+                    <div class="d-flex mb-4">
+                        <div class="icon-box me-3">
+                            <div class="bg-light rounded-circle p-3 text-primary">
+                                <i class="fa-solid fa-location-dot fa-xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="font-playfair">Visit Us</h5>
+                            <p class="text-muted">123 Love Avenue, Wedding City, NY 10001</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="icon-box me-3">
+                            <div class="bg-light rounded-circle p-3 text-primary">
+                                <i class="fa-solid fa-phone fa-xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="font-playfair">Call Us</h5>
+                            <p class="text-muted">+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+
+                    <div class="d-flex mb-4">
+                        <div class="icon-box me-3">
+                            <div class="bg-light rounded-circle p-3 text-primary">
+                                <i class="fa-solid fa-envelope fa-xl"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h5 class="font-playfair">Email Us</h5>
+                            <p class="text-muted">info@dreamwedding.com</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links mt-5">
+                        <a href="#" class="btn btn-light rounded-circle me-2"><i
+                                class="fab fa-facebook-f text-primary"></i></a>
+                        <a href="#" class="btn btn-light rounded-circle me-2"><i
+                                class="fab fa-instagram text-primary"></i></a>
+                        <a href="#" class="btn btn-light rounded-circle me-2"><i
+                                class="fab fa-twitter text-primary"></i></a>
+                        <a href="#" class="btn btn-light rounded-circle"><i
+                                class="fab fa-pinterest text-primary"></i></a>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="bg-white p-5 rounded-4 shadow-lg border">
+                        <h3 class="font-playfair mb-4">Book a Consultation</h3>
+                        <form class="needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                    <div class="invalid-feedback">Please enter your name.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone" required>
+                                    <div class="invalid-feedback">Please enter your phone number.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="date" class="form-label">Wedding Date</label>
+                                    <input type="date" class="form-control" id="date" required>
+                                    <div class="invalid-feedback">Please select a date.</div>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="package" class="form-label">Interested Package</label>
+                                    <select class="form-select" id="package" required>
+                                        <option selected disabled value="">Choose...</option>
+                                        <option value="silver">Silver Package</option>
+                                        <option value="gold">Gold Package</option>
+                                        <option value="platinum">Platinum Package</option>
+                                        <option value="custom">Custom Plan</option>
+                                    </select>
+                                    <div class="invalid-feedback">Please select a package.</div>
+                                </div>
+                                <div class="col-12">
+                                    <label for="location" class="form-label">Event Location (City/Venue)</label>
+                                    <input type="text" class="form-control" id="location" required>
+                                    <div class="invalid-feedback">Please provide a location.</div>
+                                    1
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Message / Special Requests</label>
+                                    <textarea class="form-control" id="message" rows="4"></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5 w-100">Send
+                                        Inquiry</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.1422937950147!2d-73.98513088459418!3d40.75889600109917!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25855c6480299%3A0x55194ec5a1ae072e!2sTimes%20Square!5e0!3m2!1sen!2sus!4v1626360214695!5m2!1sen!2sus"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <footer class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="font-playfair mb-3"><i class="fa-solid fa-ring text-primary me-2"></i>Dream Wedding</h3>
+                    <p class="text-secondary">Your trusted partner in creating timeless and elegant wedding experiences.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-4 text-white">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-secondary text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-secondary text-decoration-none">About</a></li>
+                        <li><a href="contact.html" class="text-secondary text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="mb-4 text-white">Contact Us</h5>
+                    <p class="text-secondary mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i>
+                        info@dreamwedding.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-secondary">
+                <p class="mb-0">&copy; 2026 Dream Wedding Planner. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>

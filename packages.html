@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages | Dream Wedding Planner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="fa-solid fa-ring me-2"></i>Dream Wedding</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="packages.html">Packages</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a href="contact.html"
+                            class="btn btn-primary btn-sm rounded-pill px-4">Book Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="section-padding bg-light text-center" style="padding-top: 150px;">
+        <div class="container" data-aos="fade-up">
+            <h1 class="font-playfair display-4">Wedding Packages</h1>
+            <p class="lead text-muted">Choose the perfect plan for your special day.</p>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-4 align-items-center">
+
+                <!-- Silver Package -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="price-card text-center">
+                        <div class="price-header mb-4">
+                            <span class="text-secondary text-uppercase fw-bold letter-spacing-2">Silver</span>
+                            <h3 class="display-6 mt-2">Essential</h3>
+                        </div>
+                        <div class="price-value">$2,000</div>
+                        <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 250px;">
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Venue Decor (Basic)
+                            </li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Photography (4 Hours)
+                            </li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Standard Buffet</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Sound System</li>
+                            <li class="mb-3 text-muted"><i class="fa-solid fa-times me-2"></i> Videography</li>
+                            <li class="mb-3 text-muted"><i class="fa-solid fa-times me-2"></i> Bridal Makeup</li>
+                        </ul>
+                        <button class="btn btn-outline-primary rounded-pill px-5" data-bs-toggle="modal"
+                            data-bs-target="#bookingModal" onclick="selectPackage('Silver Package')">Choose
+                            Plan</button>
+                    </div>
+                </div>
+
+                <!-- Gold Package -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="price-card popular text-center">
+                        <span class="badge">Most Popular</span>
+                        <div class="price-header mb-4">
+                            <span class="text-primary text-uppercase fw-bold letter-spacing-2">Gold</span>
+                            <h3 class="display-6 mt-2">Classic</h3>
+                        </div>
+                        <div class="price-value">$5,000</div>
+                        <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 250px;">
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Premium Venue Decor
+                            </li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Photography & Video (8
+                                Hours)</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Premium Buffet & Drinks
+                            </li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> DJ & Lighting</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Bridal Makeup</li>
+                            <li class="mb-3 text-muted"><i class="fa-solid fa-times me-2"></i> Destination Wedding</li>
+                        </ul>
+                        <button class="btn btn-primary rounded-pill px-5" data-bs-toggle="modal"
+                            data-bs-target="#bookingModal" onclick="selectPackage('Gold Package')">Choose Plan</button>
+                    </div>
+                </div>
+
+                <!-- Platinum Package -->
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="price-card text-center">
+                        <div class="price-header mb-4">
+                            <span class="text-secondary text-uppercase fw-bold letter-spacing-2">Platinum</span>
+                            <h3 class="display-6 mt-2">Luxury</h3>
+                        </div>
+                        <div class="price-value">$10,000+</div>
+                        <ul class="list-unstyled mb-4 text-start mx-auto" style="max-width: 250px;">
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Luxury Theme Decor</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Full Day Coverage</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Gourmet Multi-Course
+                                Meal</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Live Band & DJ</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Makeup & Wardrobe</li>
+                            <li class="mb-3"><i class="fa-solid fa-check text-primary me-2"></i> Destination Support
+                            </li>
+                        </ul>
+                        <button class="btn btn-outline-primary rounded-pill px-5" data-bs-toggle="modal"
+                            data-bs-target="#bookingModal" onclick="selectPackage('Platinum Package')">Choose
+                            Plan</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 rounded-4 shadow-lg">
+                <div class="modal-header border-0 bg-light rounded-top-4">
+                    <h5 class="modal-title font-playfair fw-bold" id="bookingModalLabel">Book Your Package</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-5">
+                    <form class="needs-validation" novalidate>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="modalName" class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="modalName" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalPhone" class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="modalPhone" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalDate" class="form-label">Wedding Date</label>
+                                <input type="date" class="form-control" id="modalDate" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalPackage" class="form-label">Selected Package</label>
+                                <input type="text" class="form-control" id="modalPackage" readonly>
+                            </div>
+                            <div class="col-12">
+                                <label for="modalMessage" class="form-label">Additional Requests</label>
+                                <textarea class="form-control" id="modalMessage" rows="3"></textarea>
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5">Confirm
+                                    Booking</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <h3 class="font-playfair mb-3"><i class="fa-solid fa-ring text-primary me-2"></i>Dream Wedding</h3>
+                    <p class="text-secondary">Your trusted partner in creating timeless and elegant wedding experiences.
+                    </p>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-4 text-white">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-secondary text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-secondary text-decoration-none">About</a></li>
+                        <li><a href="contact.html" class="text-secondary text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="mb-4 text-white">Contact Us</h5>
+                    <p class="text-secondary mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i>
+                        info@dreamwedding.com</p>
+                </div>
+            </div>
+            <hr class="border-secondary">
+            <div class="text-center text-secondary">
+                <p class="mb-0">&copy; 2026 Dream Wedding Planner. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
